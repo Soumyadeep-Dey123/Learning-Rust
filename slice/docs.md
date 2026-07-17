@@ -1,0 +1,7 @@
+- Bytes in rust, are like chars but smaller in size. Bytes take up 1 byte of space, and char takes 4 bytes, and its prefixed with a 'b'. For eg: `b'a'` is a byte and `'a'` is a char
+- `enumerate()` returns a tuple, with the first element being the index and second being the reference of that element
+- In rust, a pointer stores a memory adress, irrespective of the value it may hold. But a reference always stores adress of a memory location with a real valid value(compiler makes sure that it does)
+- The first word program can be best understood by this [image](./trpl04-07.svg)
+- `&s[..2]` and `&s[0..2]` are same. `&s[3..len]` == `&s[3..]` and `&s[0..len]` == `&s[..]`, syntactically speaking
+- Slices work by taking reference from the parent string, so their nullation creates error
+- When assigning string values to a variable like `let s = "Hello, world!";`, the string is stored inside the binary itself as a read only part of it, and not created in the heap memory. Which is why it cant be changed or mutated. Only strings created using the `String()` function, can be mutated cz they are stored in the heap, so their value can be changed, amount of memory can be altered inorder to create more or less space for them
