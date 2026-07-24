@@ -5,6 +5,11 @@
 //     sign_in_count: u64,
 // }
 
+struct Rectangle {
+    width: u32,
+    height: u32,
+}
+
 fn main() {
     // let mut user1 = User {
     //     active: true,
@@ -20,16 +25,19 @@ fn main() {
     //     ..user1 //user1 becomes unusable after this
     // };
 
-    let rect1 = (30, 50);
+    let rect1 = Rectangle {
+        width: 30,
+        height: 50,
+    };
 
     println!(
         "The area of the rectangle is {} square pixels.",
-        area(rect1)
+        area(&rect1)
     );
 }
 
-fn area(dimensions: (u32, u32)) -> u32 {
-    dimensions.0 * dimensions.1
+fn area(rectangle: &Rectangle) -> u32 {
+    rectangle.height * rectangle.width
 }
 
 // fn build_user(email: String, username: String) -> User {
