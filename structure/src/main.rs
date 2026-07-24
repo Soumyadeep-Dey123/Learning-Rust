@@ -1,31 +1,43 @@
-struct User {
-    active: bool,
-    username: String,
-    email: String,
-    sign_in_count: u64,
-}
+// struct User {
+//     active: bool,
+//     username: String,
+//     email: String,
+//     sign_in_count: u64,
+// }
 
 fn main() {
-    let mut user1 = User {
-        active: true,
-        username: String::from("someusername123"),
-        email: String::from("someone@example.com"),
-        sign_in_count: 1,
-    };
+    // let mut user1 = User {
+    //     active: true,
+    //     username: String::from("someusername123"),
+    //     email: String::from("someone@example.com"),
+    //     sign_in_count: 1,
+    // };
+    //
+    // user1.email = String::from("anotheremail@example.com");
+    //
+    // let user2 = User {
+    //     email: String::from("another@example.com"),
+    //     ..user1 //user1 becomes unusable after this
+    // };
 
-    user1.email = String::from("anotheremail@example.com");
+    let width1 = 30;
+    let height1 = 50;
 
-    let user2 = User {
-        email: String::from("another@example.com"),
-        ..user1
-    };
+    println!(
+        "The area of the rectangle is {} square pixels.",
+        area(width1, height1)
+    );
 }
 
-fn build_user(email: String, username: String) -> User {
-    User {
-        active: true,
-        username,
-        email,
-        sign_in_count: 1,
-    }
+fn area(width: u32, height: u32) -> u32 {
+    width * height
 }
+
+// fn build_user(email: String, username: String) -> User {
+//     User {
+//         active: true,
+//         username,
+//         email,
+//         sign_in_count: 1,
+//     }
+// }

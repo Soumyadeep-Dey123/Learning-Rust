@@ -1,0 +1,2 @@
+- The '..user1' should come at last, syntactically, or else there will be an error
+- There is a thing called tuple structs which are basically just structs made in a way which makes them look like a tuple. For eg : `struct Color(i32, i32, i32);`
