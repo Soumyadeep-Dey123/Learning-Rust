@@ -4,3 +4,5 @@
 - Debug is a separate, less "pretty" trait meant for developers inspecting values while debugging — not for end-user-facing output. It has a different format specifier: {:?} instead of {}.
 - So debug basically helps to.... its kinda like console log from js. `dbg!` is a macro for printing instead of relying on println. It can be used on any value to see what it takes shape as the program progresses.
 - Methods are like functions, but for structs(or enums or trait objects?)
+- In a method, the first available parameter is always self and is invoked by default, and then any other parameter if need be or mentioned
+- Methods are a subset of associated functions. Any function declared under the `impl` block of a struct is an associated function. Methods require the self parameter but other associated functions dont.
