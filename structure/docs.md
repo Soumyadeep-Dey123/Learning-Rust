@@ -6,3 +6,4 @@
 - Methods are like functions, but for structs(or enums or trait objects?)
 - In a method, the first available parameter is always self and is invoked by default, and then any other parameter if need be or mentioned
 - Methods are a subset of associated functions. Any function declared under the `impl` block of a struct is an associated function. Methods require the self parameter but other associated functions dont.
+- Each struct can have multiple `impl` blocks. Associated functions can be segregated into multiple `impl` blocks
