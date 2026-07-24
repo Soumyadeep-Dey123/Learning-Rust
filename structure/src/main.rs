@@ -1,3 +1,5 @@
+#[derive(Debug)]
+
 // struct User {
 //     active: bool,
 //     username: String,
@@ -24,9 +26,9 @@ fn main() {
     //     email: String::from("another@example.com"),
     //     ..user1 //user1 becomes unusable after this
     // };
-
+    let scale = 2;
     let rect1 = Rectangle {
-        width: 30,
+        width: dbg!(30 * scale),
         height: 50,
     };
 
@@ -34,6 +36,8 @@ fn main() {
         "The area of the rectangle is {} square pixels.",
         area(&rect1)
     );
+    // println!("rect1 is {rect1:?}");
+    dbg!(&rect1);
 }
 
 fn area(rectangle: &Rectangle) -> u32 {

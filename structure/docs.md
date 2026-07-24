@@ -1,2 +1,5 @@
 - The '..user1' should come at last, syntactically, or else there will be an error
 - There is a thing called tuple structs which are basically just structs made in a way which makes them look like a tuple. For eg : `struct Color(i32, i32, i32);`
+- By default, `println` macro displays primitve datatypes with ease. It uses a formatting known as `Display` to show the values. But, in case of structs, there is no defined way cz it is a user defined data structure, which isnt known to the compiler. So, the macro is unable to format it and thus display it.
+- Debug is a separate, less "pretty" trait meant for developers inspecting values while debugging — not for end-user-facing output. It has a different format specifier: {:?} instead of {}.
+- So debug basically helps to.... its kinda like console log from js. `dbg!` is a macro for printing instead of relying on println. It can be used on any value to see what it takes shape as the program progresses.
