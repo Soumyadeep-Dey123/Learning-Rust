@@ -1,6 +1,6 @@
 # Active Spike — Learn Rust
 
-> Started: 2026-01-30 | Resumed: 2026-05-15 | Paused : 2026-05-22 | Resumed : 2026-06-26 | Deadline: open
+> Started: 2026-01-30 | Resumed: 2026-05-15 | Paused : 2026-05-22 | Resumed : 2026-06-26 | Paused 2026-07-31 | Deadline: open
 > Goal: Get comfortable with Rust fundamentals by following the Rust Book and Piyush Garg's tutorial — well enough to eventually build systems-level projects like a web server in Rust or Go.
 
 ## Progress
@@ -10,7 +10,7 @@
 - [x] Variables, mutability, data types, functions
 - [x] Ownership, borrowing, and the borrow checker
 - [x] Slices and references
-- [ ] Structs and methods
+- [x] Structs and methods
 - [ ] Enums and pattern matching (`match`, `if let`)
 - [ ] Error handling (`Result`, `Option`, `?` operator)
 
